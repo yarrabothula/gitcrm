@@ -1,0 +1,7 @@
+{
+  "name": "Vortex Sales CRM",
+  "description": "Multi-tenant sales CRM for small teams featuring trackable quotation PDF links with real-time prospect view & note alerts, manual WhatsApp & phone call outreach, invoice generation with automated payment reminders, role-based access control, and pipeline analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
